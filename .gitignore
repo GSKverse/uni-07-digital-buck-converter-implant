@@ -1,0 +1,12 @@
+# build output
+build/
+*.hex
+*.elf
+# python
+__pycache__/
+*.pyc
+.venv/
+# editors / OS
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,40 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1290 202' width='1290' height='202' font-family='Segoe UI,Helvetica,Arial,sans-serif'>
+<style>.flow{stroke-dasharray:6 8;animation:dash 1.1s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}.blk{animation:glow 3.6s ease-in-out infinite}@keyframes glow{0%,100%{opacity:.88}50%{opacity:1}}.dot{animation:move 2.2s linear infinite}</style>
+<rect width='1290' height='202' rx='14' fill='#0b1220'/>
+<text x='645.0' y='34.0' font-size='18' text-anchor='middle' fill='#f8fafc' font-weight='600' >Digital Buck Converter for an Implantable Device: system architecture</text>
+<text x='645.0' y='56.0' font-size='12' text-anchor='middle' fill='#94a3b8' font-weight='400' >Digitally controlled step-down conversion</text>
+<g class='blk' style='animation-delay:0.0s'><rect x='40' y='76.0' width='150' height='62' rx='10' fill='#111c33' stroke='#8b5cf6' stroke-width='2'/></g>
+<text x='115.0' y='103.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='600' >Li-ion cell</text>
+<text x='115.0' y='118.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='400' >3.7 V</text>
+<g class='blk' style='animation-delay:0.6s'><rect x='252' y='76.0' width='150' height='62' rx='10' fill='#111c33' stroke='#8b5cf6' stroke-width='2'/></g>
+<text x='327.0' y='96.0' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='600' >Power stage</text>
+<text x='327.0' y='111.0' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='400' >L = 10 µH</text>
+<text x='327.0' y='126.0' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='400' >C = 4.7 µF</text>
+<g class='blk' style='animation-delay:1.2s'><rect x='464' y='76.0' width='150' height='62' rx='10' fill='#111c33' stroke='#8b5cf6' stroke-width='2'/></g>
+<text x='539.0' y='103.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='600' >Output 1.8 V</text>
+<text x='539.0' y='118.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='400' >to ASIC</text>
+<g class='blk' style='animation-delay:1.7999999999999998s'><rect x='676' y='76.0' width='150' height='62' rx='10' fill='#111c33' stroke='#8b5cf6' stroke-width='2'/></g>
+<text x='751.0' y='103.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='600' >Feedback</text>
+<text x='751.0' y='118.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='400' >ADC</text>
+<g class='blk' style='animation-delay:2.4s'><rect x='888' y='76.0' width='150' height='62' rx='10' fill='#111c33' stroke='#8b5cf6' stroke-width='2'/></g>
+<text x='963.0' y='103.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='600' >Digital PI</text>
+<text x='963.0' y='118.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='400' >+ soft start</text>
+<g class='blk' style='animation-delay:3.0s'><rect x='1100' y='76.0' width='150' height='62' rx='10' fill='#111c33' stroke='#8b5cf6' stroke-width='2'/></g>
+<text x='1175.0' y='103.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='600' >PWM 1 MHz</text>
+<text x='1175.0' y='118.5' font-size='12.5' text-anchor='middle' fill='#e2e8f0' font-weight='400' >duty</text>
+<path d='M190,107.0 C221.0,107.0 221.0,107.0 246,107.0' fill='none' stroke='#334155' stroke-width='2'/>
+<path class='flow' d='M190,107.0 C221.0,107.0 221.0,107.0 246,107.0' fill='none' stroke='#8b5cf6' stroke-width='2.4' style='animation-delay:0.0s'/>
+<polygon points='244,102.0 252,107.0 244,112.0' fill='#8b5cf6'/>
+<path d='M402,107.0 C433.0,107.0 433.0,107.0 458,107.0' fill='none' stroke='#334155' stroke-width='2'/>
+<path class='flow' d='M402,107.0 C433.0,107.0 433.0,107.0 458,107.0' fill='none' stroke='#8b5cf6' stroke-width='2.4' style='animation-delay:0.3s'/>
+<polygon points='456,102.0 464,107.0 456,112.0' fill='#8b5cf6'/>
+<path d='M614,107.0 C645.0,107.0 645.0,107.0 670,107.0' fill='none' stroke='#334155' stroke-width='2'/>
+<path class='flow' d='M614,107.0 C645.0,107.0 645.0,107.0 670,107.0' fill='none' stroke='#8b5cf6' stroke-width='2.4' style='animation-delay:0.6s'/>
+<polygon points='668,102.0 676,107.0 668,112.0' fill='#8b5cf6'/>
+<path d='M826,107.0 C857.0,107.0 857.0,107.0 882,107.0' fill='none' stroke='#334155' stroke-width='2'/>
+<path class='flow' d='M826,107.0 C857.0,107.0 857.0,107.0 882,107.0' fill='none' stroke='#8b5cf6' stroke-width='2.4' style='animation-delay:0.8999999999999999s'/>
+<polygon points='880,102.0 888,107.0 880,112.0' fill='#8b5cf6'/>
+<path d='M1038,107.0 C1069.0,107.0 1069.0,107.0 1094,107.0' fill='none' stroke='#334155' stroke-width='2'/>
+<path class='flow' d='M1038,107.0 C1069.0,107.0 1069.0,107.0 1094,107.0' fill='none' stroke='#8b5cf6' stroke-width='2.4' style='animation-delay:1.2s'/>
+<polygon points='1092,102.0 1100,107.0 1092,112.0' fill='#8b5cf6'/>
+</svg>
